@@ -1,0 +1,186 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+body {
+  background-color: #ccd6ff;
+  text-align: center;
+}
+#main {
+  padding: 5px;
+}
+
+#form-outer {
+  background-color: #e6ebff;
+  width: 75%;
+  height: auto;
+  margin: 0 auto;
+  padding: 5px;
+  max-width: 900px;
+}
+
+/* #survey-form {
+  height: auto;
+} */
+
+.left-tab {
+  display: inline-block;
+  width: 40%;
+  text-align: right;
+  vertical-align: top;
+  margin-top: 10px;
+  padding: 5px;
+}
+.right-tab {
+  display: inline-block;
+  width: 45%;
+  text-align: left;
+  vertical-align: middle;
+}
+.input-field {
+  padding: 5px;
+  border: 1px solid gray;
+  border-radius: 4px;
+  height: 20px;
+  margin: 10px;
+  width: 80%;
+}
+.dropdown {
+  padding: 5px;
+  border: 1px solid gray;
+  border-radius: 4px;
+  height: 40px;
+  margin: 10px;
+  width: 84%;
+}
+.radio-label,
+.checkbox-label {
+   display: block;
+  margin-left: 5px;
+  margin-top: 15px;
+  padding: 2px;
+}
+button {
+  background-color: #22ade1;
+  border-radius: 4px;
+  font-size: 1em;
+  margin: 10px;
+  padding: 10px;
+
+}
+
+button:hover {
+  background-color: #1a91bd; /* slightly darker blue */
+  transform: scale(1.03); /* slight grow effect */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* soft shadow */
+}
+
+
+
+fieldset {
+  border: none;
+}
+
+legend {
+  float: left;
+  text-align: right;
+  /* background-color: papayawhip; */
+  width: 47%;
+}
+
+.radio-group, .checkbox-group{
+  display: inline-block;
+  /* background-color: rebeccapurple; */
+  text-align: left;
+  width: 47%;
+  margin-left: -30px;
+  margin-top: -15px;
+}
+
+
+@media screen and (max-width: 520px) {
+  .left-tab {
+    width: 90%;
+    text-align: left;
+  }
+
+  .right-tab {
+    float: left;
+    width: 90%;
+  }
+  .input-field {
+    width: 100%;
+  }
+  select {
+    width: 100%;
+  }
+  legend {
+    float: left;
+    width: 100%;
+    text-align: left;
+    
+    /* background-color: rebeccapurple; */
+  }
+  .radio-group,  .checkbox-group {
+    display: block;
+    width: 100%;
+    /* background-color: #1a91bd; */
+    margin-left: -10px;
+    margin-top: 35px;
+    
+  }
+
+  .checkbox-group{
+   padding-top: 10px;
+  }
+}
